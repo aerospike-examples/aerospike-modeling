@@ -1,5 +1,11 @@
 # Aerospike Modeling Examples
 
+## IMPORTANT
+* A new Aerospike data modeling guide will live in [aerospike/data-modeling-guide](https://github.com/aerospike/data-modeling-guide). 
+* Modern, practical examples are in [aerospike-examples/use-case-cookbook](https://github.com/aerospike-examples/use-case-cookbook).
+* This repo will be archived.
+
+## OLD NEWS
 This repository contains examples of how Aerospike's complex [data types](https://www.aerospike.com/docs/guide/data-types.html),
 in particular [Map](https://www.aerospike.com/docs/guide/cdt-map.html)
 and [List](https://www.aerospike.com/docs/guide/cdt-list.html) can be used to
